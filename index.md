@@ -1,0 +1,1 @@
+# Pokémon Wiki\nWelkom bij de Pokémon Wiki! Leer alles over Pokémon!
