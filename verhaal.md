@@ -1,2 +1,2 @@
 # Verhaal
-## Over de reis van een Pokémon-trainer.
+## Nieuwe plot: Ash vangt een zeldzame Pokémon.
