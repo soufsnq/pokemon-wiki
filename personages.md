@@ -1,0 +1,1 @@
+# Pokémon\nKorte beschrijving van Pikachu.
