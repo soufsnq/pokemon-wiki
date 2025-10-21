@@ -1,2 +1,2 @@
 # Verhaal
-## Over de reis van een Pokémon-trainer.
+## Over de voedsel van een Pokémon-trainer.
